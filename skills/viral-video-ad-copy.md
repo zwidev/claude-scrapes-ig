@@ -304,6 +304,9 @@ gets a veto").
 - **Every link verified and logged.** A Burke chain with one invented link is worthless, and the
   surprising jumps are exactly where audiences check. Cut a link you can't source rather than smooth it.
 - **Mark speculation as speculation** ("probably", "one theory is"). Never state a contested link as fact.
+- **Let real people carry the chain.** In films, use as many interview clips on the topic as can be
+  found. Every clip runs at least 15 s and up to 2 min, unbroken, with no narration over it. A link
+  told by someone who was there beats any narration of it.
 - **Real people only in their own real footage or archive.** Use AI only for gap shots of objects,
   places and processes, never to invent a real person or document.
 
@@ -350,6 +353,7 @@ Answer each before delivering. Any "no" → rewrite that beat.
 - [ ] Does the chain jump across fields?
 - [ ] Does the end snap back to the start and to the viewer's life?
 - [ ] Is every link sourced?
+- [ ] (Films) Is every available interview used, each clip 15 s to 2 min?
 
 **Compliance**
 - [ ] Are there no profit, return or health claims, and no invented numbers?
