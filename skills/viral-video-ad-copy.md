@@ -143,6 +143,11 @@ without opening it:
 - **Make it about the viewer's life** (sleep, time, money, status, family), not features.
 - **Every frame adds new information.** Beats link with "but" or "therefore", never "and then".
 - **Shareable means retellable in one sentence**, with a high-energy emotion (humour, surprise).
+- **James Burke chain** (house style for The Knock-On Effect, and a strong Shorts format). Open on
+  an ordinary present-day thing plus an impossible-looking link. Walk real cause-and-effect links that
+  jump across fields, each hinged with "which meant… / but… / so…". Snap back to the viewer's life at
+  the end, with the product as the last link, never the first. Source every link. The full method is
+  in Part 3 of the rulebook.
 
 ## Deeper reference
 
@@ -250,6 +255,60 @@ Run every script and caption through the **pre-flight checklist** at the bottom 
 
 ---
 
+## Part 3 — The James Burke chain ("Connections" / the knock-on effect)
+
+Burke's method is the house style for The Knock-On Effect films and works for Shorts too. It is the
+5-step story check in its purest form: a puzzle opened at the start, a chain of "therefore"s, and a
+payoff that lands back in the viewer's own life. If VIDEO-RULES.md (rule 11) on Conrad's machine
+differs from this, that file wins.
+
+### The shape
+1. **Start in the present, with something ordinary.** Use an object, habit or moment the viewer knows:
+   a phone, a coffee, a bank card, a stop-loss. Don't open in history.
+2. **Pose the impossible-looking link.** "What does a medieval wool tax have to do with your crypto
+   wallet?" The distance between the two ends is the hook: an information gap the viewer can't leave.
+3. **Walk the chain one link at a time.** Each link is a real cause and effect, often an accident or
+   an unintended side-effect. Nobody planned the outcome. That is the point.
+4. **Cross fields.** Money leads to war, war to weather, weather to engineering, engineering to fashion.
+   The jumps sideways are what make it surprising. Staying in one field makes it a lecture.
+5. **Hinge every link with "which meant…", "but…", "so…", "and that was a problem, because…"**
+   Never "and then". This is the but/therefore rule, Burke style.
+6. **Close the loop.** The last link snaps back to the object from the start, and to the viewer: "…which
+   is why the thing in your pocket works the way it does." The payoff is the click of recognition.
+7. **Land the bigger idea lightly.** Change is unpredictable, has no single inventor, and today's small
+   decision is tomorrow's knock-on effect. Make it one line, not a sermon.
+
+### The voice
+- **A guide talking to one person**, wry, curious, conversational. Show amazement at the chain, not
+  cleverness about it.
+- **Concrete over abstract.** Use named people, real places, physical objects, actual numbers. Every
+  link must be something the viewer can picture.
+- **Small human accidents** (a spilled chemical, a missed boat, a tax dodge) carry big consequences.
+  Those are the moments people retell.
+- **Gentle humour and understatement**, especially at the turn where the chain takes its strangest jump.
+- **Cliffhanger at every section break.** End each section on the link that hasn't been explained yet.
+- **One-take reveal.** Where possible, the final connection lands in a single unbroken piece to camera
+  or shot, so it feels discovered rather than edited.
+
+### Burke for Shorts (30–60 s)
+Use 3–4 links, not 10:
+- **0–2 s:** the ordinary thing plus the impossible link, as an on-screen question.
+- **Middle:** two or three "which meant…" jumps, one image each, every frame a new link.
+- **End:** snap back to the viewer's life and to the product's place in the chain. Ask "What's the
+  strangest connection you know?" to drive comments.
+
+The product never leads. It shows up as the last link in the chain ("…and that's why the risk engine
+gets a veto").
+
+### Rules that keep it honest
+- **Every link verified and logged.** A Burke chain with one invented link is worthless, and the
+  surprising jumps are exactly where audiences check. Cut a link you can't source rather than smooth it.
+- **Mark speculation as speculation** ("probably", "one theory is"). Never state a contested link as fact.
+- **Real people only in their own real footage or archive.** Use AI only for gap shots of objects,
+  places and processes, never to invent a real person or document.
+
+---
+
 ## Compliance guardrails (these override the rules above)
 
 - **No profit, return or win-rate claims** for trading, investment or crypto products.
@@ -284,6 +343,13 @@ Answer each before delivering. Any "no" → rewrite that beat.
 - [ ] Does the hook / headline work alone?
 - [ ] Is the main objection answered?
 - [ ] Is there one clear call to action?
+
+**Burke chain (where used)**
+- [ ] Does it open on an ordinary, present-day thing plus an impossible-looking link?
+- [ ] Is every link real cause and effect, hinged with "which meant / but / so"?
+- [ ] Does the chain jump across fields?
+- [ ] Does the end snap back to the start and to the viewer's life?
+- [ ] Is every link sourced?
 
 **Compliance**
 - [ ] Are there no profit, return or health claims, and no invented numbers?
